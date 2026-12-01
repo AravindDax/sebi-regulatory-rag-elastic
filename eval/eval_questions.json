@@ -1,0 +1,362 @@
+[
+  {
+    "qid": "Q01",
+    "question": "Review of margin framework for commodity derivatives",
+    "expected_circular_ids": [
+      "105799"
+    ],
+    "type": "exact"
+  },
+  {
+    "qid": "Q02",
+    "question": "What is the minimum initial margin for high volatility commodities?",
+    "expected_circular_ids": [
+      "105799"
+    ],
+    "type": "detail"
+  },
+  {
+    "qid": "Q03",
+    "question": "Reporting requirements under FATCA and CRS for intermediaries",
+    "expected_circular_ids": [
+      "105705"
+    ],
+    "type": "exact"
+  },
+  {
+    "qid": "Q04",
+    "question": "Do brokers have to report foreign tax residency details of their clients to the tax department?",
+    "expected_circular_ids": [
+      "105705"
+    ],
+    "type": "everyday"
+  },
+  {
+    "qid": "Q05",
+    "question": "Form 166 XML generation",
+    "expected_circular_ids": [
+      "105705"
+    ],
+    "type": "detail"
+  },
+  {
+    "qid": "Q06",
+    "question": "Who can decide whether an investor is an accredited investor?",
+    "expected_circular_ids": [
+      "105618"
+    ],
+    "type": "everyday"
+  },
+  {
+    "qid": "Q07",
+    "question": "Minimum securities market exposure for an individual to become an accredited investor",
+    "expected_circular_ids": [
+      "105618"
+    ],
+    "type": "detail"
+  },
+  {
+    "qid": "Q08",
+    "question": "Are NRIs automatically treated as accredited investors?",
+    "expected_circular_ids": [
+      "105618"
+    ],
+    "type": "everyday"
+  },
+  {
+    "qid": "Q09",
+    "question": "Net settlement of funds for mutual fund schemes in the cash market",
+    "expected_circular_ids": [
+      "105616"
+    ],
+    "type": "exact"
+  },
+  {
+    "qid": "Q10",
+    "question": "Can a mutual fund offset its buy and sell trades so it pays only the difference?",
+    "expected_circular_ids": [
+      "105616"
+    ],
+    "type": "everyday"
+  },
+  {
+    "qid": "Q11",
+    "question": "How much can I trade in USD-INR futures without proving underlying exposure?",
+    "expected_circular_ids": [
+      "105614"
+    ],
+    "type": "everyday"
+  },
+  {
+    "qid": "Q12",
+    "question": "USD 5 million limit for currency derivatives contracts",
+    "expected_circular_ids": [
+      "105614"
+    ],
+    "type": "detail"
+  },
+  {
+    "qid": "Q13",
+    "question": "KYC for NRIs",
+    "expected_circular_ids": [
+      "105603"
+    ],
+    "type": "everyday"
+  },
+  {
+    "qid": "Q14",
+    "question": "Can a client living abroad complete KYC online without coming to India?",
+    "expected_circular_ids": [
+      "105603"
+    ],
+    "type": "everyday"
+  },
+  {
+    "qid": "Q15",
+    "question": "Requirements for video in person verification of overseas clients",
+    "expected_circular_ids": [
+      "105603"
+    ],
+    "type": "detail"
+  },
+  {
+    "qid": "Q16",
+    "question": "Can REIT units be listed abroad?",
+    "expected_circular_ids": [
+      "105558"
+    ],
+    "type": "everyday"
+  },
+  {
+    "qid": "Q17",
+    "question": "Unitholder approval percentage needed for issuing depository receipts on REIT units",
+    "expected_circular_ids": [
+      "105558"
+    ],
+    "type": "detail"
+  },
+  {
+    "qid": "Q18",
+    "question": "Can a privately placed InvIT issue depository receipts?",
+    "expected_circular_ids": [
+      "105557"
+    ],
+    "type": "exact"
+  },
+  {
+    "qid": "Q19",
+    "question": "Cooling off period for offer for sale by private listed InvITs",
+    "expected_circular_ids": [
+      "105539"
+    ],
+    "type": "exact"
+  },
+  {
+    "qid": "Q20",
+    "question": "How long must sellers wait between two stake sales of an illiquid private InvIT?",
+    "expected_circular_ids": [
+      "105539"
+    ],
+    "type": "everyday"
+  },
+  {
+    "qid": "Q21",
+    "question": "Deadline for accessibility audit of digital platforms for persons with disabilities",
+    "expected_circular_ids": [
+      "105523"
+    ],
+    "type": "everyday"
+  },
+  {
+    "qid": "Q22",
+    "question": "Appointment of IAAP auditor",
+    "expected_circular_ids": [
+      "105523"
+    ],
+    "type": "detail"
+  },
+  {
+    "qid": "Q23",
+    "question": "How often is KYC review done for foreign portfolio investors?",
+    "expected_circular_ids": [
+      "105504"
+    ],
+    "type": "everyday"
+  },
+  {
+    "qid": "Q24",
+    "question": "No-change declaration at the time of continuance of FPI registration",
+    "expected_circular_ids": [
+      "105504"
+    ],
+    "type": "detail"
+  },
+  {
+    "qid": "Q25",
+    "question": "Deadline for debenture trustees to move non-SEBI activities into a separate business unit",
+    "expected_circular_ids": [
+      "105454"
+    ],
+    "type": "detail"
+  },
+  {
+    "qid": "Q26",
+    "question": "Do research analysts need to record phone calls with institutional clients?",
+    "expected_circular_ids": [
+      "105400"
+    ],
+    "type": "everyday"
+  },
+  {
+    "qid": "Q27",
+    "question": "How long must research analysts keep records of client interactions?",
+    "expected_circular_ids": [
+      "105400"
+    ],
+    "type": "detail"
+  },
+  {
+    "qid": "Q28",
+    "question": "Margin waiver after early pay-in of securities",
+    "expected_circular_ids": [
+      "105364"
+    ],
+    "type": "exact"
+  },
+  {
+    "qid": "Q29",
+    "question": "If I sell shares and deliver them early, can I take new positions without extra margin?",
+    "expected_circular_ids": [
+      "105364"
+    ],
+    "type": "everyday"
+  },
+  {
+    "qid": "Q30",
+    "question": "Closing auction session timings",
+    "expected_circular_ids": [
+      "105293"
+    ],
+    "type": "exact"
+  },
+  {
+    "qid": "Q31",
+    "question": "How is the expiry day settlement price of index derivatives calculated?",
+    "expected_circular_ids": [
+      "105293"
+    ],
+    "type": "detail"
+  },
+  {
+    "qid": "Q32",
+    "question": "Colour coded risk indicator for bonds",
+    "expected_circular_ids": [
+      "105081"
+    ],
+    "type": "everyday"
+  },
+  {
+    "qid": "Q33",
+    "question": "Which colour shows AAA rated debt securities?",
+    "expected_circular_ids": [
+      "105081"
+    ],
+    "type": "detail"
+  },
+  {
+    "qid": "Q34",
+    "question": "Can a listed NBFC raise money through private placement of bonds without a merchant banker?",
+    "expected_circular_ids": [
+      "105080"
+    ],
+    "type": "everyday"
+  },
+  {
+    "qid": "Q35",
+    "question": "Maximum number of ISINs maturing in a financial year for debt securities",
+    "expected_circular_ids": [
+      "105076"
+    ],
+    "type": "exact"
+  },
+  {
+    "qid": "Q36",
+    "question": "Investor awareness messages on stock broker trading apps",
+    "expected_circular_ids": [
+      "104858"
+    ],
+    "type": "exact"
+  },
+  {
+    "qid": "Q37",
+    "question": "Penalty for breaching client position limits in commodity derivatives",
+    "expected_circular_ids": [
+      "104387"
+    ],
+    "type": "exact"
+  },
+  {
+    "qid": "Q38",
+    "question": "When is an agricultural commodity classified as a broad commodity?",
+    "expected_circular_ids": [
+      "104387"
+    ],
+    "type": "detail"
+  },
+  {
+    "qid": "Q39",
+    "question": "Deadline for angel funds to onboard only accredited investors",
+    "expected_circular_ids": [
+      "104323"
+    ],
+    "type": "detail"
+  },
+  {
+    "qid": "Q40",
+    "question": "Do FPIs investing only in government bonds need to give investor group details?",
+    "expected_circular_ids": [
+      "104319"
+    ],
+    "type": "everyday"
+  },
+  {
+    "qid": "Q41",
+    "question": "Implementation date for ETF price band and pre-open call auction norms",
+    "expected_circular_ids": [
+      "104094"
+    ],
+    "type": "detail"
+  },
+  {
+    "qid": "Q42",
+    "question": "How quickly must a cyber attack be reported to SEBI?",
+    "expected_circular_ids": [
+      "103915"
+    ],
+    "type": "everyday"
+  },
+  {
+    "qid": "Q43",
+    "question": "FIRE format for cyber incident reporting",
+    "expected_circular_ids": [
+      "103915"
+    ],
+    "type": "exact"
+  },
+  {
+    "qid": "Q44",
+    "question": "IT resilience index for market infrastructure institutions",
+    "expected_circular_ids": [
+      "103913"
+    ],
+    "type": "exact"
+  },
+  {
+    "qid": "Q45",
+    "question": "How are stock exchange IT systems scored for reliability and uptime?",
+    "expected_circular_ids": [
+      "103913"
+    ],
+    "type": "everyday"
+  }
+]

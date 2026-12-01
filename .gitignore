@@ -1,0 +1,17 @@
+# Secrets
+.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Downloaded and generated data (rebuild with src/1_collect.py)
+data/
+urls.txt
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/

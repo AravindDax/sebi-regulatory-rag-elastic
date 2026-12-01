@@ -1,0 +1,6 @@
+requests
+beautifulsoup4
+pymupdf
+elasticsearch>=9,<10
+openai
+python-dotenv

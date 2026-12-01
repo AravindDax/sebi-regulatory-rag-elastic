@@ -1,0 +1,164 @@
+﻿qid,question,covered_by_circulars,answer,passages_from,citation_check,your_verdict
+H01,Can an NRI invetsmen in India -ins tock market,yes,"**FROM SEBI CIRCULARS**
+
+- An “individual Person Resident Outside India (PROI) client” includes Non‑Resident Indians (NRIs)[Circular HO/38/30/12(3)2026-MIRSD-POD2/I/25175/2026, dated 2026-11-04].  
+- SEBI has relaxed the requirement that a client be physically present in India during digital KYC for PROI clients who are located in a Financial Action Task Force (FATF)‑compliant country; intermediaries may accept digital submission of KYC information and supporting documents from such clients[Circular HO/38/30/12(3)2026-MIRSD-POD2/I/25175/2026, dated 2026-11-04].  
+- The relaxation on geo‑tagging for NRIs that was previously allowed in a 2025 circular is now superseded by this 2026 circular[Circular HO/38/30/12(3)2026-MIRSD-POD2/I/25175/2026, dated 2026-11-04][Circular HO/38/30/12(3)2026-MIRSD-POD2/I/25175/2026, dated 2026-11-04].  
+- For PROI clients residing in FATF non‑compliant countries, the existing KYC process (including physical location requirements) continues to apply[Circular HO/38/30/12(3)2026-MIRSD-POD2/I/25175/2026, dated 2026-11-04].  
+- The new provisions become effective 30 days after the circular’s issue (i.e., from 3 December 2026) for onboarding of every individual PROI client except those in FATF non‑compliant countries[Circular HO/38/30/12(3)2026-MIRSD-POD2/I/25175/2026, dated 2026-11-04].  
+
+**Interpretation:**  
+Yes, an NRI can invest in Indian securities, provided the intermediary completes the KYC/​KRA validation as per the revised SEBI KYC framework. If the NRI is in a FATF‑compliant country, digital KYC can be done without being physically present in India; otherwise, the earlier (pre‑relaxation) KYC rules apply.
+
+---
+
+**GENERAL INFORMATION (not from SEBI circulars - please verify)**  
+
+Investing in Indian equities by NRIs is generally permitted under the Portfolio Investment Scheme (PIS) administered by the Reserve Bank of India (RBI). NRIs must open a demat and trading account through a SEBI‑registered broker, comply with RBI foreign exchange regulations, and adhere to any tax withholding or reporting obligations. Current procedural details, limits, and documentation requirements are available on the RBI and SEBI websites or from a qualified financial/legal professional. Please verify the latest rules before proceeding.",HO/38/30/12(3)2026-MIRSD-POD2/I/25175/2026 [2026-11-04] Review of Know Your Client process for individual Person Resident Outside India clients | HO/47/18/11(1)2026-MRD-TPD1/I/19509/2026 [2026-08-24] IT Resilience Index for Market Infrastructure Institutions (MIIs) | HO/24/13/(1)2026-IMD-POD-2/I/25242/2026 [2026-11-05] Framework for net settlement of funds for transactions undertaken by mutual fund schemes in cash market,ok,
+H02,Can they use an Indian accoutnf for invetsment in INdia,yes,"**FROM SEBI CIRCULARS**
+
+- The requirement that a client be physically present in India during digital on‑boarding is **relaxed for an individual PROI client located in a Financial Action Task Force (FATF)‑compliant country**; the intermediary may accept digital submission of KYC information and supporting documents from such a client[Circular HO/38/30/12(3)2026-MIRSD-POD2/I/25175/2026, dated 2026-11-04][Circular HO/38/30/12(3)2026-MIRSD-POD2/I/25175/2026, dated 2026-11-04].  
+- For PROI clients, the intermediary can retrieve the client’s PAN and CKYC ID (if available) and obtain the KYC record from the KRA or Central KYC Records Registry (CKYCRR), allowing the client’s information to be shared with another intermediary without the client having to be in India[Circular HO/38/30/12(3)2026-MIRSD-POD2/I/25175/2026, dated 2026-11-04].  
+- The new circular supersedes earlier geo‑tagging relaxations and the earlier KYC Master Circular, but **the extant KYC process continues for clients residing in FATF non‑compliant countries**[Circular HO/38/30/12(3)2026-MIRSD-POD2/I/25175/2026, dated 2026-11-04][Circular HO/38/30/12(3)2026-MIRSD-POD2/I/25175/2026, dated 2026-11-04].  
+
+**Interpretation for the question**  
+Based on these provisions, an individual Person Resident Outside India (NRI, OCI, or foreign national) **can use an Indian brokerage or depository account to invest in Indian securities**, provided:
+
+1. The client is resident in a FATF‑compliant country (or otherwise complies with the standard KYC process).  
+2. The intermediary completes the digital KYC/on‑boarding as outlined (digital submission, verification via KRA/CKYCRR, video‑in‑person verification, etc.).  
+
+If the client resides in a FATF‑non‑compliant country, the traditional (non‑relaxed) KYC requirements apply, but the ability to hold an Indian investment account is still permitted once those requirements are satisfied.  
+
+---  
+
+**GENERAL INFORMATION (not from SEBI circulars - please verify)**  
+
+The ability of non‑resident individuals to invest in Indian securities is governed primarily by SEBI regulations (KYC, FPI registration, etc.) and the Foreign Exchange Management Act (FEMA) administered by the Reserve Bank of India. Detailed procedural steps, documentation requirements, and any limits on investment amounts are published on the SEBI and RBI websites and in the latest Master Circulars. Users should consult the current SEBI circulars, the RBI’s FEMA guidelines, and possibly seek advice from a qualified financial or legal professional to ensure compliance with the latest rules.",HO/38/30/12(3)2026-MIRSD-POD2/I/25175/2026 [2026-11-04] Review of Know Your Client process for individual Person Resident Outside India clients | HO/17/11/19(7)2026-DDHS-RAC/I/24932/2026 [2026-11-02] Framework for Issuance of Depository Receipts on Units of REITs​,ok,
+H03,What is the tax rate for the NRI  on stock martekt exit,yes,"**FROM SEBI CIRCULARS**
+
+- For short‑term capital gains arising on the sale of listed equity shares (or units of equity‑oriented funds/business trusts) that are subject to Securities Transaction Tax (STT), the tax rate is **15 % plus applicable surcharge and cess**. This rate has been **increased to 20 % plus surcharge and cess** effective 23 July 2024[Circular SEBI/HO/IMD/IMD-RAC-3/P/CIR/2025/125, dated 2025-09-09].  
+
+- For long‑term capital gains on the same specified assets (shares of Indian companies, debentures, deposits in Indian companies, etc.), the tax rate is **10 % plus applicable surcharge and cess**. This rate has been **increased to 12.5 % plus surcharge and cess** effective 23 July 2024[Circular SEBI/HO/IMD/IMD-RAC-3/P/CIR/2025/125, dated 2025-09-09].  
+
+- For long‑term capital gains on other capital assets held by NRIs (i.e., assets not covered under the “specified assets” definition), the tax rate is **20 % plus applicable surcharge and cess**[Circular SEBI/HO/IMD/IMD-RAC-3/P/CIR/2025/125, dated 2025-09-09].","HO/38/30/12(3)2026-MIRSD-POD2/I/25175/2026 [2026-11-04] Review of Know Your Client process for individual Person Resident Outside India clients | HO/38/14/(18)2026-MIRSD-POD2/I/25560/2026 [2026-11-11] Reporting requirement under Foreign Account Tax Compliance Act (FATCA) and Common Reporting Standard (CRS) revised through Income-Tax Act, 2025 read with Income-Tax Rules, 2026 | SEBI/HO/MIRSD/MIRSD-PoD/P/CIR/2025/109 [2025-07-29] Operational Efficiency in Monitoring of Non-Resident Indians (NRIs) Position Limits in Exchange Traded Derivatives Contracts - Ease of Doing Investment",ok,
+H04,Any specila concession for NRIs,yes,"**FROM SEBI CIRCULARS**
+
+- The earlier “relaxation on geo‑tagging requirement in India for NRIs while undertaking re‑KYC” (circular HO/38/30/12(1)2025) has been **superseded** by the current circular (2026) [Circular HO/38/30/12(3)2026-MIRSD-POD2/I/25175/2026, dated 2026-11-04][Circular HO/38/30/12(3)2026-MIRSD-POD2/I/25175/2026, dated 2026-11-04].  
+- For **individual PROI clients (NRIs, OCI or foreign nationals) located in a FATF‑compliant country**, the requirement that the client be physically present in India for digital onboarding is **relaxed**; intermediaries may accept digital submission of KYC information and supporting documents [Circular HO/38/30/12(3)2026-MIRSD-POD2/I/25175/2026, dated 2026-11-04].  
+- The same circular states that **for clients residing in FATF non‑compliant countries**, the existing KYC process **continues to apply** with no special concession [Circular HO/38/30/12(3)2026-MIRSD-POD2/I/25175/2026, dated 2026-11-04][Circular HO/38/30/12(3)2026-MIRSD-POD2/I/25175/2026, dated 2026-11-04].  
+- The provisions of the KYC Master Circular are **partially superseded** to the extent of these changes [Circular HO/38/30/12(3)2026-MIRSD-POD2/I/25175/2026, dated 2026-11-04].  
+
+Thus, the special concession for NRIs is the ability to complete digital KYC remotely (without being in India) **only if they are resident in a FATF‑compliant jurisdiction**; otherwise, standard KYC requirements remain.",HO/38/30/12(3)2026-MIRSD-POD2/I/25175/2026 [2026-11-04] Review of Know Your Client process for individual Person Resident Outside India clients | HO/17/11/17(5)2026-DDHS-POD2/I/18791/2026 [2026-08-14] Framework for Calculation of Net Distributable Cash Flows for InvITs | SEBI/HO/DDHS/DDHS-PoD-2/I/11698/2026 [2026-05-15] Status of SPVs post conclusion or termination of Concession Agreement,ok,
+H05,Ho will they change the stock holding once there status chnages from NRIS to citizen?,no,"**FROM SEBI CIRCULARS**  
+The SEBI circulars in this database do not cover this question.  
+
+**GENERAL INFORMATION (not from SEBI circulars – please verify)**  
+When an investor’s residential status changes from NRI to Indian citizen, the investor is generally required to update their KYC details with the intermediary (broker, depository participant, etc.) to reflect the new status. This may involve submitting proof of Indian residence, identity documents (e.g., PAN, Aadhaar), and any other documents prescribed by the intermediary. Once the KYC is updated, the investor’s account will be re‑classified from an NRI account to a resident‑Indian (RI) account, and the holdings will be treated under the regulations applicable to resident investors (e.g., tax treatment, repatriation rules, and position‑limit norms).  
+
+The specific procedures and any required forms are set by SEBI‑registered intermediaries and may be detailed on the SEBI website or by the broker’s compliance department. It is advisable to contact your broker or depository participant and consult the latest SEBI guidelines or a qualified professional to ensure the transition is handled correctly.",HO/38/30/12(3)2026-MIRSD-POD2/I/25175/2026 [2026-11-04] Review of Know Your Client process for individual Person Resident Outside India clients | SEBI/HO/MIRSD/MIRSD-PoD/P/CIR/2025/109 [2025-07-29] Operational Efficiency in Monitoring of Non-Resident Indians (NRIs) Position Limits in Exchange Traded Derivatives Contracts - Ease of Doing Investment | HO/19/34/14(10)2026-AFD-POD3/I/24814/2026 [2026-10-30] Rationalisation of periodicity of KYC review for FPIs,ok,
+H06,Is there minimum investemtn fro NRIs,no,"**FROM SEBI CIRCULARS**  
+The SEBI circulars in this database do not cover this question.  
+
+**GENERAL INFORMATION (not from SEBI circulars – please verify)**  
+Whether a minimum investment amount is required for NRIs depends on the specific securities product (e.g., equities, mutual funds, ETFs, derivatives, InvITs, etc.) and the platform or intermediary used. Such limits are generally prescribed by SEBI regulations, the Reserve Bank of India (under FEMA), and sometimes by the issuing entity or the stock exchange.  
+
+To find the current minimum investment requirements for NRIs, you should:  
+
+1. Check the latest SEBI circulars or regulations applicable to the particular instrument (available on the SEBI website).  
+2. Review the RBI’s foreign exchange guidelines (FEMA) for any caps or thresholds on NRI investments.  
+3. Consult the prospectus or offering documents of the specific security, which will state any minimum subscription amount for NRIs.  
+4. Contact the broker, depository participant, or a qualified financial/legal professional for up‑to‑date guidance.  
+
+Please verify the exact figures and applicability with the official sources or a professional advisor before making any investment.",HO/38/30/12(3)2026-MIRSD-POD2/I/25175/2026 [2026-11-04] Review of Know Your Client process for individual Person Resident Outside India clients | HO/17/11/19(7)2026-DDHS-RAC/I/24930/2026 [2026-11-02] Framework for Issuance of Depository Receipts on Units of InvITs​ | SEBI/HO/MIRSD/MIRSD-PoD/P/CIR/2025/109 [2025-07-29] Operational Efficiency in Monitoring of Non-Resident Indians (NRIs) Position Limits in Exchange Traded Derivatives Contracts - Ease of Doing Investment,ok,
+H07,Cna NRIs invest in IPO,no,"**FROM SEBI CIRCULARS**  
+The SEBI circulars in this database do not cover this question.  
+
+**GENERAL INFORMATION (not from SEBI circulars - please verify)**  
+Non‑Resident Indians (NRIs) are generally permitted to subscribe to Indian IPOs, but they must do so through channels that comply with both SEBI regulations and the Reserve Bank of India’s foreign exchange rules (FEMA). Typical requirements include:
+
+* Holding an NRE, NRO or FCNR account with a bank that is authorized to route equity investments.  
+* Maintaining a demat account with a SEBI‑registered broker who is authorized to serve NRIs.  
+* Completing the KYC process as prescribed for NRIs, which usually involves submission of identity, address proof, PAN, and a declaration of the source of funds.  
+* Obtaining a valid PAN (Permanent Account Number) and, where applicable, a Tax Residency Certificate (TRC).  
+* Ensuring that the investment amount does not exceed the limits set under FEMA for overseas portfolio investors.
+
+The exact procedural steps, documentation, and any caps on investment are detailed in SEBI’s “Regulations for Issue of Capital and Disclosure Requirements” and RBI’s FEMA guidelines. NRIs should consult their broker, the issuing company’s prospectus, and the latest SEBI and RBI notifications, or seek professional advice, to confirm the current requirements before participating in an IPO.",HO/38/30/12(3)2026-MIRSD-POD2/I/25175/2026 [2026-11-04] Review of Know Your Client process for individual Person Resident Outside India clients | SEBI/HO/MIRSD/MIRSD-PoD/P/CIR/2025/109 [2025-07-29] Operational Efficiency in Monitoring of Non-Resident Indians (NRIs) Position Limits in Exchange Traded Derivatives Contracts - Ease of Doing Investment | HO/24/13/17(1)2026-IMD-POD-1/I/16895/2026 [2026-07-21] Certification Requirements for Distribution of Specialized Investment Funds (SIFs),ok,
+H08,what is the tax slab for NRIs for stock,no,"**FROM SEBI CIRCULARS**  
+The SEBI circulars in this database do not cover this question.  
+
+---  
+
+**GENERAL INFORMATION (not from SEBI circulars - please verify)**  
+The tax treatment of stock‑related income for Non‑Resident Indians (NRIs) is governed by the Income‑Tax Act, 2025 (which replaced the earlier Act) and the associated Income‑Tax Rules, 2026.   
+
+- **Short‑term capital gains (STCG)** on listed equity shares that are subject to Securities Transaction Tax (STT) are taxed at a specific rate prescribed in the Act (the rate has been increased to 20 % for transactions on Indian exchanges, but the exact slab for NRIs follows the same rule).  
+- **Long‑term capital gains (LTCG)** on listed equity shares exceeding the exemption threshold are taxed at a separate rate set by the Finance Ministry.  
+- For other capital assets (e.g., unlisted securities, mutual fund units, debentures), STCG is taxed according to the applicable personal income‑tax slab rates for NRIs, while LTCG may be taxed at a different prescribed rate.  
+
+The exact slab percentages, exemption limits, and any applicable surcharge or cess can change with each annual Finance Act. Current rates are published on the official Income‑Tax Department website and in the latest Finance Act documents.  
+
+**Please verify the current NRI tax slabs with the Income‑Tax Department, a qualified tax professional, or the latest official government publications.**","SEBI/HO/IMD/IMD-RAC-3/P/CIR/2025/125 [2025-09-09] Format of Disclosure Document for Portfolio Managers | HO/38/14/(18)2026-MIRSD-POD2/I/25560/2026 [2026-11-11] Reporting requirement under Foreign Account Tax Compliance Act (FATCA) and Common Reporting Standard (CRS) revised through Income-Tax Act, 2025 read with Income-Tax Rules, 2026 | SEBI/HO/MIRSD/MIRSD-PoD/P/CIR/2025/109 [2025-07-29] Operational Efficiency in Monitoring of Non-Resident Indians (NRIs) Position Limits in Exchange Traded Derivatives Contracts - Ease of Doing Investment",ok,
+H09,when was the last report released by Sebi on NRIs rules and regultions,yes,"**FROM SEBI CIRCULARS**  
+- The most recent SEBI circular that addresses rules and regulations for NRIs (referred to as “individual Person Resident Outside India (PROI)”) was issued on **4 November 2026**. This circular reviews the Know Your Client (KYC) process for such clients and supersedes the earlier relaxation on geo‑tagging requirement for NRIs[Circular HO/38/30/12(3)2026-MIRSD-POD2/I/25175/2026, dated 2026-11-04][Circular HO/38/30/12(3)2026-MIRSD-POD2/I/25175/2026, dated 2026-11-04].","HO/38/14/(18)2026-MIRSD-POD2/I/25560/2026 [2026-11-11] Reporting requirement under Foreign Account Tax Compliance Act (FATCA) and Common Reporting Standard (CRS) revised through Income-Tax Act, 2025 read with Income-Tax Rules, 2026 | HO/38/30/12(3)2026-MIRSD-POD2/I/25175/2026 [2026-11-04] Review of Know Your Client process for individual Person Resident Outside India clients | HO/38/11/(9)2026-MIRSD-POD/I/15382/2026 [2026-07-03] Handling of Client’s Unpaid Securities by Trading Members",ok,
+H10,Any special perks for NRIs on stock market,no,"**FROM SEBI CIRCULARS**
+
+- The latest SEBI circular on NRI participation in exchange‑traded derivatives removes the mandatory requirement for NRIs to notify the clearing member(s) and to obtain a Custodial Participant (CP) code. NRIs can now trade without a CP code, and their position limits will be the same as the client‑level limits that SEBI specifies from time to time[Circular SEBI/HO/MIRSD/MIRSD-PoD/P/CIR/2025/109, dated 2025-07-29].  
+- Exchanges and clearing corporations must inform members of this change, amend relevant bye‑laws/rules, and provide an option for existing NRI clients to exit from a CP code within 90 days of the circular’s issuance[Circular SEBI/HO/MIRSD/MIRSD-PoD/P/CIR/2025/109, dated 2025-07-29].  
+- No other SEBI circular in the provided database mentions any additional benefits, reduced fees, tax exemptions, or other “special perks” for NRIs in the equity (stock) market.
+
+**The SEBI circulars in this database do not cover this question.**
+
+---
+
+**GENERAL INFORMATION (not from SEBI circulars – please verify)**  
+
+NRIs wishing to invest in Indian equities must comply with regulations administered by multiple authorities:
+
+- **RBI / FEMA** – governs the overall framework for foreign investment, including the routes (Portfolio Investment Scheme, direct investment through a designated bank, etc.) and limits on holdings.  
+- **SEBI** – sets market‑level rules such as KYC, position limits, and disclosure requirements for NRI investors.  
+- **Income Tax Department** – oversees tax treatment of capital gains, dividend income, and any applicable tax treaty benefits.
+
+While SEBI does not prescribe special perks, NRIs may benefit from:
+
+- Access to the same market‑wide position limits as resident investors.  
+- The ability to trade without a CP code, simplifying the onboarding process.  
+- Potential tax treaty advantages that can reduce withholding tax on dividends or capital gains, depending on the NRI’s country of residence.
+
+For the most current and detailed information on any concessions, fee structures, or tax benefits, consult:
+
+- The latest RBI notifications on the **Foreign Exchange Management Act (FEMA)** and the **Portfolio Investment Scheme (PIS)**.  
+- SEBI’s current circulars and guidelines on NRI participation (available on the SEBI website).  
+- The Income Tax Department’s portal or a qualified tax professional for up‑to‑date tax treaty provisions.
+
+Please verify the latest official sources or seek professional advice before making investment decisions.",HO/47/18/11(1)2026-MRD-TPD1/I/19509/2026 [2026-08-24] IT Resilience Index for Market Infrastructure Institutions (MIIs) | SEBI/HO/MIRSD/MIRSD-PoD/P/CIR/2025/109 [2025-07-29] Operational Efficiency in Monitoring of Non-Resident Indians (NRIs) Position Limits in Exchange Traded Derivatives Contracts - Ease of Doing Investment | HO/38/30/12(3)2026-MIRSD-POD2/I/25175/2026 [2026-11-04] Review of Know Your Client process for individual Person Resident Outside India clients,ok,
+H11,How long will  take to set a NRI account??,no,"**FROM SEBI CIRCULARS**  
+The SEBI circulars in this database do not cover this question.  
+
+**GENERAL INFORMATION (not from SEBI circulars – please verify)**  
+The time required to open an NRI (Non‑Resident Indian) trading or demat account varies with the broker or intermediary you choose. Generally, the process involves:  
+
+1. Submission of the required KYC documents (identity proof, address proof, PAN, passport, etc.).  
+2. Verification of those documents, which may be done digitally or physically depending on the broker’s workflow and the client’s location (including any FATF‑compliant country considerations).  
+3. Completion of any additional compliance steps such as linking a bank account, signing agreements, and, for certain products, obtaining approvals (e.g., for foreign portfolio investor registration).  
+
+Brokers often provide an estimated timeline on their websites or during onboarding—commonly ranging from a few days to a couple of weeks—but the exact duration depends on the completeness of the documentation, the speed of verification, and any regulatory checks that may be required.  
+
+For the most accurate and up‑to‑date information, consult the specific broker’s account‑opening guidelines or contact their customer support, and you may also refer to SEBI’s official website or a qualified financial professional.",HO/38/30/12(3)2026-MIRSD-POD2/I/25175/2026 [2026-11-04] Review of Know Your Client process for individual Person Resident Outside India clients | SEBI/HO/MIRSD/MIRSD-PoD/P/CIR/2025/109 [2025-07-29] Operational Efficiency in Monitoring of Non-Resident Indians (NRIs) Position Limits in Exchange Traded Derivatives Contracts - Ease of Doing Investment,ok,
+H12,According to Sebi who is NRIs,yes,"**FROM SEBI CIRCULARS**
+
+- SEBI defines an individual Person Resident Outside India (PROI) client to include a **Non‑Resident Indian (NRI)**, an Overseas Citizen of India (OCI) or a foreign national[Circular HO/38/30/12(3)2026-MIRSD-POD2/I/25175/2026, dated 2026-11-04].  
+- The term **NRI** is linked to the definition of “non‑resident” in the Income Tax Act, 1961, which means a person who is not a “resident” in India; “resident” is defined as a person who is resident in India within the meaning of section 6 of that Act[Circular HO/38/30/12(3)2026-MIRSD-POD2/I/25175/2026, dated 2026-11-04].  
+
+These passages together indicate that, according to SEBI, an NRI is a person who is not resident in India (i.e., a non‑resident Indian as per the Income Tax Act).","HO/38/30/12(3)2026-MIRSD-POD2/I/25175/2026 [2026-11-04] Review of Know Your Client process for individual Person Resident Outside India clients | SEBI/HO/MIRSD/MIRSD-PoD/P/CIR/2025/109 [2025-07-29] Operational Efficiency in Monitoring of Non-Resident Indians (NRIs) Position Limits in Exchange Traded Derivatives Contracts - Ease of Doing Investment | HO/17/11/24(1)2026-DDHS-POD1/I/18526/2026 [2026-08-11] Amendment to SEBI (Issue and Listing of Municipal Debt Securities) Regulations, 2015 (“ILMDS Regulations”)",ok,
+H13,which all brokers support NRis investment which is regulated under sebi,no,"**FROM SEBI CIRCULARS**  
+The SEBI circulars in this database do not cover this question.  
+
+**GENERAL INFORMATION (not from SEBI circulars – please verify)**  
+Investments by Non‑Resident Indians (NRIs) in Indian securities are regulated primarily by the Securities and Exchange Board of India (SEBI) under the SEBI (Stock Brokers) Regulations and related circulars. Additionally, the Reserve Bank of India (RBI) governs foreign exchange aspects of NRI investments through the Foreign Exchange Management Act (FEMA) and the Liberalised Remittance Scheme (LRS). Broker‑specific eligibility, platform support, and KYC requirements for NRIs are typically disclosed on each broker’s website or by contacting them directly. For the most up‑to‑date list of brokers that facilitate NRI investments, consult the SEBI website, the RBI’s FEMA portal, or the individual broker’s disclosures, and consider seeking advice from a qualified financial or legal professional.","HO/38/24/(15)2026-MIRSD-PODMMC/I/22872/2026 [2026-10-01] Display of “investor awareness message(s)” by stock brokers on their trading apps and websites, under Project Jagrook | HO/17/11/(2)2026-DDHS-POD1/I/18769/2026 [2026-08-14] Modification in the regulatory framework for Online Bond Platform Providers (OBPPs) including measures for promoting ease of doing business | SEBI/HO/MIRSD/MIRSD-PoD/P/CIR/2025/109 [2025-07-29] Operational Efficiency in Monitoring of Non-Resident Indians (NRIs) Position Limits in Exchange Traded Derivatives Contracts - Ease of Doing Investment",ok,
+H14,Any NRI helpline nmber in Sebi,yes,"**FROM SEBI CIRCULARS**  
+- The circular on the Review of Know Your Client process for individual Person Resident Outside India (PROI) clients provides a contact number for queries: 022‑2644 9293 [Circular HO/38/30/12(3)2026-MIRSD-POD2/I/25175/2026, dated 2026-11-04].","HO/38/30/12(3)2026-MIRSD-POD2/I/25175/2026 [2026-11-04] Review of Know Your Client process for individual Person Resident Outside India clients | HO/17/11/24(1)2026-DDHS-POD1/I/18526/2026 [2026-08-11] Amendment to SEBI (Issue and Listing of Municipal Debt Securities) Regulations, 2015 (“ILMDS Regulations”) | SEBI/HO/MIRSD/MIRSD-PoD/P/CIR/2025/109 [2025-07-29] Operational Efficiency in Monitoring of Non-Resident Indians (NRIs) Position Limits in Exchange Traded Derivatives Contracts - Ease of Doing Investment",ok,
+H15,What was this NRI rule fro investment intrdouced as a seperate entity,no,"**FROM SEBI CIRCULARS**  
+The SEBI circulars in this database do not cover this question.  
+
+**GENERAL INFORMATION (not from SEBI circulars – please verify)**  
+Rules governing investment by Non‑Resident Indians (NRIs) in Indian securities are primarily overseen by the Securities and Exchange Board of India (SEBI) and, for foreign exchange aspects, by the Reserve Bank of India (RBI) under the Foreign Exchange Management Act (FEMA). Details on any separate entity or specific framework introduced for NRI investments can be found on the official SEBI website (www.sebi.gov.in) under the “Legal → Circulars” section, as well as on the RBI’s website (www.rbi.org.in) under the “Foreign Exchange Management” notifications. Because regulations evolve, you should verify the current provisions with the latest SEBI circulars, RBI notifications, or consult a qualified financial‑legal professional.","SEBI/HO/MIRSD/MIRSD-PoD/P/CIR/2025/109 [2025-07-29] Operational Efficiency in Monitoring of Non-Resident Indians (NRIs) Position Limits in Exchange Traded Derivatives Contracts - Ease of Doing Investment | HO/38/14/(18)2026-MIRSD-POD2/I/25560/2026 [2026-11-11] Reporting requirement under Foreign Account Tax Compliance Act (FATCA) and Common Reporting Standard (CRS) revised through Income-Tax Act, 2025 read with Income-Tax Rules, 2026 | HO/38/30/12(3)2026-MIRSD-POD2/I/25175/2026 [2026-11-04] Review of Know Your Client process for individual Person Resident Outside India clients",ok,
